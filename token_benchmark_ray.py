@@ -108,6 +108,7 @@ def get_token_throughput_latencies(
                 sampling_params=default_sampling_params,
                 llm_api=llm_api,
             )
+            
             req_launcher.launch_requests(request_config)
 
             outs = req_launcher.get_next_ready()
